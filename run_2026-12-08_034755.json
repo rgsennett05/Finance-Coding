@@ -1,0 +1,448 @@
+{
+  "run_at": "2026-12-08T03:47:55.731536+00:00",
+  "mode": "paper",
+  "market_open": false,
+  "settings": {
+    "tickers": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "JPM",
+      "KO",
+      "XOM",
+      "VOO"
+    ],
+    "benchmark": "VOO",
+    "risk": {
+      "max_position_pct": 0.1,
+      "min_cash_pct": 0.1,
+      "max_open_positions": 10,
+      "stop_loss_pct": 0.08,
+      "trim_buffer_pct": 0.01,
+      "cooldown_days": 7
+    },
+    "routine_model": "claude-haiku-5-5",
+    "portfolio_manager_model": "claude-opus-5-5",
+    "portfolio_manager_mode": "rules",
+    "market_weight": 0.6,
+    "fundamentals_weight": 0.4,
+    "buy_above": 0.33,
+    "sell_below": -0.33
+  },
+  "portfolio_before": {
+    "portfolio_value": 97334.95,
+    "cash": 57824.15,
+    "positions": {
+      "AAPL": {
+        "ticker": "AAPL",
+        "qty": 29,
+        "market_value": 10105.63,
+        "avg_entry": 328.826552
+      },
+      "KO": {
+        "ticker": "KO",
+        "qty": 104,
+        "market_value": 10001.68,
+        "avg_entry": 94.87
+      },
+      "MSFT": {
+        "ticker": "MSFT",
+        "qty": 21,
+        "market_value": 9653.49,
+        "avg_entry": 458.092857
+      },
+      "XOM": {
+        "ticker": "XOM",
+        "qty": 60,
+        "market_value": 9750.0,
+        "avg_entry": 165.273333
+      }
+    },
+    "pending_buys": {},
+    "recently_stopped": {}
+  },
+  "signals": [
+    {
+      "ticker": "AAPL",
+      "price": 349.41,
+      "sma50": 344.8981,
+      "sma200": 307.44104999999996,
+      "return_1m": 0.013958212420197347,
+      "return_3m": 0.10481881995826225,
+      "momentum_12_1": 0.22773264928031933,
+      "rsi14": 50.80754099901601,
+      "volatility": 0.2482135239251295,
+      "volume_ratio": 0.7655922323244784,
+      "trend_score": 1.0,
+      "momentum_score": 0.7591088309343978,
+      "rsi_score": 0.0,
+      "score": 0.792,
+      "label": "bullish",
+      "explanation": "Price $349.41 is above its 50- and 200-day averages, an uptrend. Over the past year (excluding the last month) it moved +22.8%, and +1.4% in the last month. RSI 51 is in the normal range. Signal: bullish.",
+      "explained_by": "rules (no AI key set)"
+    },
+    {
+      "ticker": "MSFT",
+      "price": 458.79,
+      "sma50": 515.6581000000001,
+      "sma200": 447.42494999999997,
+      "return_1m": -0.14451136511961804,
+      "return_3m": -0.07112487852283766,
+      "momentum_12_1": 0.11501756866332613,
+      "rsi14": 32.563470537439684,
+      "volatility": 0.34215815934547156,
+      "volume_ratio": 1.0328691975823814,
+      "trend_score": 0.0,
+      "momentum_score": 0.38339189554442044,
+      "rsi_score": 0.0,
+      "score": 0.173,
+      "label": "neutral",
+      "explanation": "Price $458.79 sits between its 50- and 200-day averages, a mixed trend. Over the past year (excluding the last month) it moved +11.5%, and -14.5% in the last month. RSI 33 is in the normal range. Signal: neutral.",
+      "explained_by": "rules (no AI key set)"
+    },
+    {
+      "ticker": "NVDA",
+      "price": 130.77,
+      "sma50": 192.8445,
+      "sma200": 201.47957499999995,
+      "return_1m": -0.2798612258384272,
+      "return_3m": -0.4209104596581348,
+      "momentum_12_1": -0.01013900245298438,
+      "rsi14": 31.79874694133798,
+      "volatility": 0.5308398591456788,
+      "volume_ratio": 0.814333689522965,
+      "trend_score": -1.0,
+      "momentum_score": -0.03379667484328127,
+      "rsi_score": 0.0,
+      "score": -0.465,
+      "label": "bearish",
+      "explanation": "Price $130.77 is below its 50- and 200-day averages, a downtrend. Over the past year (excluding the last month) it moved -1.0%, and -28.0% in the last month. RSI 32 is in the normal range. Signal: bearish.",
+      "explained_by": "rules (no AI key set)"
+    },
+    {
+      "ticker": "JPM",
+      "price": 314.75,
+      "sma50": 332.1006,
+      "sma200": 325.62572500000005,
+      "return_1m": -0.06718629601090631,
+      "return_3m": -0.10974402489039747,
+      "momentum_12_1": 0.06741324222580758,
+      "rsi14": 37.380945628530924,
+      "volatility": 0.22981999297657354,
+      "volume_ratio": 0.6942290183517436,
+      "trend_score": -1.0,
+      "momentum_score": 0.22471080741935862,
+      "rsi_score": 0.0,
+      "score": -0.349,
+      "label": "bearish",
+      "explanation": "Price $314.75 is below its 50- and 200-day averages, a downtrend. Over the past year (excluding the last month) it moved +6.7%, and -6.7% in the last month. RSI 37 is in the normal range. Signal: bearish.",
+      "explained_by": "rules (no AI key set)"
+    },
+    {
+      "ticker": "KO",
+      "price": 96.36,
+      "sma50": 93.38119999999999,
+      "sma200": 84.75305,
+      "return_1m": 0.006318207926478969,
+      "return_3m": 0.08930590097219082,
+      "momentum_12_1": 0.35909445745511315,
+      "rsi14": 53.52126136937274,
+      "volatility": 0.19155108538737836,
+      "volume_ratio": 0.9525081606693532,
+      "trend_score": 1.0,
+      "momentum_score": 1.0,
+      "rsi_score": 0.0,
+      "score": 0.9,
+      "label": "bullish",
+      "explanation": "Price $96.36 is above its 50- and 200-day averages, an uptrend. Over the past year (excluding the last month) it moved +35.9%, and +0.6% in the last month. RSI 54 is in the normal range. Signal: bullish.",
+      "explained_by": "rules (no AI key set)"
+    },
+    {
+      "ticker": "XOM",
+      "price": 162.16,
+      "sma50": 168.97619999999998,
+      "sma200": 157.371275,
+      "return_1m": -0.019114444713283274,
+      "return_3m": 0.009116649553501999,
+      "momentum_12_1": 0.411423204985913,
+      "rsi14": 44.42525822170883,
+      "volatility": 0.27401669154753366,
+      "volume_ratio": 0.8019801554954384,
+      "trend_score": 0.0,
+      "momentum_score": 1.0,
+      "rsi_score": 0.0,
+      "score": 0.45,
+      "label": "bullish",
+      "explanation": "Price $162.16 sits between its 50- and 200-day averages, a mixed trend. Over the past year (excluding the last month) it moved +41.1%, and -1.9% in the last month. RSI 44 is in the normal range. Signal: bullish.",
+      "explained_by": "rules (no AI key set)"
+    },
+    {
+      "ticker": "VOO",
+      "price": 662.82,
+      "sma50": 692.0416999999999,
+      "sma200": 675.6102999999999,
+      "return_1m": -0.01649998516188389,
+      "return_3m": -0.058708248125425966,
+      "momentum_12_1": 0.071106166560712,
+      "rsi14": 41.88907642301456,
+      "volatility": 0.15046640286333987,
+      "volume_ratio": 0.6786775849493876,
+      "trend_score": -1.0,
+      "momentum_score": 0.23702055520237336,
+      "rsi_score": 0.0,
+      "score": -0.343,
+      "label": "bearish",
+      "explanation": "Price $662.82 is below its 50- and 200-day averages, a downtrend. Over the past year (excluding the last month) it moved +7.1%, and -1.6% in the last month. RSI 42 is in the normal range. Signal: bearish.",
+      "explained_by": "rules (no AI key set)"
+    }
+  ],
+  "fundamentals": [
+    {
+      "ticker": "AAPL",
+      "available": true,
+      "reason": "",
+      "company": "Apple Inc.",
+      "fiscal_year_end": "2026-09-26",
+      "is_bank": false,
+      "price": 349.41,
+      "pe": 38.9097995545657,
+      "fcf_yield": 0.02679486295939841,
+      "revenue_growth": 0.1505979656911629,
+      "operating_margin": 0.3300997840587761,
+      "roe": 1.17915480895328,
+      "debt_to_equity": 0.6968677794331493,
+      "scores": {
+        "valuation": -0.5500934107985805,
+        "growth": 1.0,
+        "profitability": 1.0,
+        "health": 0.533096730078648
+      },
+      "score": 0.496,
+      "label": "strong",
+      "explanation": "P/E 39 (expensive), free-cash-flow yield 2.7%, revenue +15% last fiscal year, operating margin 33%, return on equity 118%, debt 0.7\u00d7 equity (fiscal year ending 2026-09-26). Fundamentals: strong.",
+      "explained_by": "rules (no AI key set)"
+    },
+    {
+      "ticker": "MSFT",
+      "available": true,
+      "reason": "",
+      "company": "MICROSOFT CORP",
+      "fiscal_year_end": "2026-06-30",
+      "is_bank": false,
+      "price": 458.79,
+      "pe": 25.559331476323123,
+      "fcf_yield": 0.01966121093161047,
+      "revenue_growth": 0.17788686799846665,
+      "operating_margin": 0.4678081840892722,
+      "roe": 0.30233483352811,
+      "debt_to_equity": 0.09108314665666034,
+      "scores": {
+        "valuation": -0.4242827017453056,
+        "growth": 1.0,
+        "profitability": 1.0,
+        "health": 1.0
+      },
+      "score": 0.644,
+      "label": "strong",
+      "explanation": "P/E 26 (fairly priced), free-cash-flow yield 2.0%, revenue +18% last fiscal year, operating margin 47%, return on equity 30%, debt 0.1\u00d7 equity (fiscal year ending 2026-06-30). Fundamentals: strong.",
+      "explained_by": "rules (no AI key set)"
+    },
+    {
+      "ticker": "NVDA",
+      "available": true,
+      "reason": "",
+      "company": "NVIDIA CORP",
+      "fiscal_year_end": "2026-01-25",
+      "is_bank": false,
+      "price": 130.77,
+      "pe": 26.687755102040818,
+      "fcf_yield": 0.030675631124552082,
+      "revenue_growth": 0.6547353579009478,
+      "operating_margin": 0.6038168363141272,
+      "roe": 0.7633333969089534,
+      "debt_to_equity": 0.05383583503398117,
+      "scores": {
+        "valuation": -0.23708002108164317,
+        "growth": 1.0,
+        "profitability": 1.0,
+        "health": 1.0
+      },
+      "score": 0.691,
+      "label": "strong",
+      "explanation": "P/E 27 (fairly priced), free-cash-flow yield 3.1%, revenue +65% last fiscal year, operating margin 60%, return on equity 76%, debt 0.1\u00d7 equity (fiscal year ending 2026-01-25). Fundamentals: strong.",
+      "explained_by": "rules (no AI key set)"
+    },
+    {
+      "ticker": "JPM",
+      "available": true,
+      "reason": "",
+      "company": "JPMORGAN CHASE & CO",
+      "fiscal_year_end": "2025-12-31",
+      "is_bank": true,
+      "price": 314.75,
+      "pe": 15.721778221778223,
+      "fcf_yield": null,
+      "revenue_growth": 0.027546238933068956,
+      "operating_margin": null,
+      "roe": 0.1574007140531622,
+      "debt_to_equity": null,
+      "scores": {
+        "valuation": 0.7442414614773627,
+        "growth": -0.22453761066931044,
+        "profitability": 0.07400714053162183,
+        "health": null
+      },
+      "score": 0.198,
+      "label": "average",
+      "explanation": "P/E 16 (fairly priced), revenue +3% last fiscal year, return on equity 16% (fiscal year ending 2025-12-31). Bank: margin, cash-flow and debt measures don't apply, so it's judged on price, growth and return on equity. Fundamentals: average.",
+      "explained_by": "rules (no AI key set)"
+    },
+    {
+      "ticker": "KO",
+      "available": true,
+      "reason": "",
+      "company": "COCA COLA CO",
+      "fiscal_year_end": "2025-12-31",
+      "is_bank": false,
+      "price": 96.36,
+      "pe": 31.69736842105263,
+      "fcf_yield": 0.012775874547976145,
+      "revenue_growth": 0.018699135164998548,
+      "operating_margin": 0.28706117936630443,
+      "roe": 0.4074419472162641,
+      "debt_to_equity": 1.1659361497093474,
+      "scores": {
+        "valuation": -0.713515302730805,
+        "growth": -0.3130086483500145,
+        "profitability": 0.9482447174652178,
+        "health": -0.018748411422761624
+      },
+      "score": -0.024,
+      "label": "average",
+      "explanation": "P/E 32 (expensive), free-cash-flow yield 1.3%, revenue +2% last fiscal year, operating margin 29%, return on equity 41%, debt 1.2\u00d7 equity (fiscal year ending 2025-12-31). Fundamentals: average.",
+      "explained_by": "rules (no AI key set)"
+    },
+    {
+      "ticker": "XOM",
+      "available": false,
+      "reason": "No annual report (10-K) figures found in the SEC data.",
+      "company": "ExxonMobil Holdings Corporation",
+      "fiscal_year_end": null,
+      "is_bank": false,
+      "price": null,
+      "pe": null,
+      "fcf_yield": null,
+      "revenue_growth": null,
+      "operating_margin": null,
+      "roe": null,
+      "debt_to_equity": null,
+      "scores": {},
+      "score": null,
+      "label": "n/a",
+      "explanation": "",
+      "explained_by": "rules (no AI key set)"
+    },
+    {
+      "ticker": "VOO",
+      "available": false,
+      "reason": "A fund that tracks an index, not a company, so there are no company fundamentals.",
+      "company": "",
+      "fiscal_year_end": null,
+      "is_bank": false,
+      "price": null,
+      "pe": null,
+      "fcf_yield": null,
+      "revenue_growth": null,
+      "operating_margin": null,
+      "roe": null,
+      "debt_to_equity": null,
+      "scores": {},
+      "score": null,
+      "label": "n/a",
+      "explanation": "",
+      "explained_by": "rules (no AI key set)"
+    }
+  ],
+  "decisions": [
+    {
+      "ticker": "AAPL",
+      "action": "hold",
+      "reason": "HOLD: blended score +0.67 = market +0.79 \u00d7 60% + fundamentals +0.50 \u00d7 40%; we own it and it's above the sell level.",
+      "proposal": null
+    },
+    {
+      "ticker": "KO",
+      "action": "hold",
+      "reason": "HOLD: blended score +0.53 = market +0.90 \u00d7 60% + fundamentals -0.02 \u00d7 40%; we own it and it's above the sell level.",
+      "proposal": null
+    },
+    {
+      "ticker": "XOM",
+      "action": "hold",
+      "reason": "HOLD: blended score +0.45 (market +0.45 only; no fundamentals available); we own it and it's above the sell level.",
+      "proposal": null
+    },
+    {
+      "ticker": "MSFT",
+      "action": "hold",
+      "reason": "HOLD: blended score +0.36 = market +0.17 \u00d7 60% + fundamentals +0.64 \u00d7 40%; we own it and it's above the sell level.",
+      "proposal": null
+    },
+    {
+      "ticker": "NVDA",
+      "action": "hold",
+      "reason": "HOLD (stay out): blended score -0.00 = market -0.47 \u00d7 60% + fundamentals +0.69 \u00d7 40%; not high enough to buy.",
+      "proposal": null
+    },
+    {
+      "ticker": "JPM",
+      "action": "hold",
+      "reason": "HOLD (stay out): blended score -0.13 = market -0.35 \u00d7 60% + fundamentals +0.20 \u00d7 40%; not high enough to buy.",
+      "proposal": null
+    },
+    {
+      "ticker": "VOO",
+      "action": "hold",
+      "reason": "VOO is the benchmark we measure against; it is never traded.",
+      "proposal": null
+    }
+  ],
+  "risk_review": [],
+  "orders": [],
+  "trims": [],
+  "stop_maintenance": [
+    {
+      "ticker": "AAPL",
+      "action": "ok",
+      "qty": 29,
+      "stop_price": 302.52,
+      "detail": "Stop-loss in place: 29 shares at $302.52.",
+      "status": "done"
+    },
+    {
+      "ticker": "KO",
+      "action": "ok",
+      "qty": 104,
+      "stop_price": 87.28,
+      "detail": "Stop-loss in place: 104 shares at $87.28.",
+      "status": "done"
+    },
+    {
+      "ticker": "MSFT",
+      "action": "replace",
+      "qty": 21,
+      "stop_price": 421.45,
+      "detail": "Adjusting stop-loss: price $414.18 \u2192 $421.45 (8% under the $458.09 we paid).",
+      "status": "done"
+    },
+    {
+      "ticker": "XOM",
+      "action": "ok",
+      "qty": 60,
+      "stop_price": 152.05,
+      "detail": "Stop-loss in place: 60 shares at $152.05.",
+      "status": "done"
+    }
+  ],
+  "alerts": []
+}
